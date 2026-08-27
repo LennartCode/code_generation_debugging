@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug Code Generation",
+            "request": "attach",
+            "type": "dart",
+            // Make sure to replace the URL every time after running
+            // dart run build_runner build --force-jit --dart-jit-vm-arg "--observe" --dart-jit-vm-arg "--pause-isolates-on-start" --verbose
+            "vmServiceUri": "",
+            "program": ".dart_tool/build/entrypoint/build.dart"
+        }
+    ]
+}

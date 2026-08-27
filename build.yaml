@@ -1,0 +1,15 @@
+builders:
+  exampleBuilder:
+    import: "package:code_generation_debugging/builder.dart"
+    builder_factories: ["exampleBuilder"]
+    build_extensions: {".dart": ["example.g.part"]}
+    auto_apply: dependents
+    build_to: cache
+    applies_builders: ["source_gen|combining_builder"]
+targets:
+  $default:
+    builders:
+      code_generation_debugging|exampleBuilder:
+        enabled: true
+        generate_for:
+         - lib/src/**
